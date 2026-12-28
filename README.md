@@ -138,3 +138,9 @@ El esquema final debe documentar nombres y tipos exactos de columnas antes de ge
 6. Mantener fuera de producción todo dato financiero de ejemplo; mover los correos autorizados y el ID de hoja a propiedades privadas.
 
 Claude debe trabajar en cambios pequeños, explicar archivos y decisiones antes de modificar el despliegue, y nunca publicar la aplicación ni cargar datos reales sin autorización explícita.
+
+## Base histórica y documentación de arranque
+
+La hoja anterior “Finanzas en Pareja v2” fue revisada como referencia. Su estructura y riesgos de migración están documentados en [docs/REVISION-DATOS-LEGACY.md](docs/REVISION-DATOS-LEGACY.md). No se copiaron montos ni filas personales a este repositorio.
+
+El prompt para que Claude trabaje en esta base está en [docs/PROMPT-CLAUDE-MVP.md](docs/PROMPT-CLAUDE-MVP.md). La migración debe ejecutarse solo en modo de prueba, con la hoja origen privada y de solo lectura, y no debe importar ni publicar datos reales hasta que Alexis revise el mapeo y autorice ese paso.
